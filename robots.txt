@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heytakenote.github.io/sitemap.xml
